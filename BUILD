@@ -14,7 +14,7 @@
 # ==============================================================================
 
 exports_files(glob(["requirements*"]) + [
-    "configure",
+    "configure hiii",
     "configure.py",
     "ACKNOWLEDGEMENTS",
     "AUTHORS",
